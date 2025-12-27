@@ -1,0 +1,87 @@
+header {
+    background-image: url(../images/5.jpg);
+    background-size: cover;
+    background-position: center center;
+}
+
+.layer {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+.layer h1 {
+    font-size: 70px;
+    color: #ff305b;
+}
+
+nav ul li a 
+{
+    color: white;
+}
+nav h2 {
+    color: #ff305b;
+}
+a:hover
+{
+    text-decoration: none;
+}
+
+
+.title h2 {
+    font-size: 80px;
+    font-weight: 900;
+    color: #f1f1f1;
+}
+.title h3 {
+    font-size: 40px;
+    font-weight: 900;
+    color: #000;
+}
+.color {
+    color: #ff305b;
+}
+
+.carousel-item img
+{
+    width: 75px;
+    border: solid 2px #fff;
+    transform: translateY(50%);
+}
+
+.clint
+{
+    border: solid 2px #f1f1f1;
+}
+
+.carousel-indicators li
+{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    text-indent: 0;
+}
+
+
+
+
+
+.taxi
+{
+    width: 200px;
+    transform: rotatey(180deg);
+    animation-name: move;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    /* animation-direction: alternate; */
+    position: relative;
+}
+
+@keyframes move
+{
+    0%{left: 0;     transform: rotatey(180deg);
+    }
+    50%{left: 900px;     transform: rotatey(180deg);
+    }
+    51%{    transform: rotatey(360deg);
+    }
+    100%{left: 0;     transform: rotatey(360deg);
+    }
+}
